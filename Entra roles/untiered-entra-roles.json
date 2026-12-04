@@ -1,5 +1,13 @@
 [
     {
+        "detectedOn": "2026-12-04",
+        "apiEvent": "added",
+        "id": "749877fd-c267-4b82-94fd-cc50a0e4bff4",
+        "assetName": "Organizational Data Source Reader",
+        "assetDefinition": "Read organizational data source configurations, data quality reports, and metadata in Microsoft 365 without configuring data ingestion, connections, or settings.",
+        "documentationUri": "https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#organizational-data-source-reader"
+    },
+    {
         "detectedOn": "2026-11-21",
         "apiEvent": "added",
         "id": "ddc7372f-4ece-4e8d-8010-1b36d9992d23",
