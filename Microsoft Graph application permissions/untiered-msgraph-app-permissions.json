@@ -1,5 +1,85 @@
 [
     {
+        "detectedOn": "2026-12-11",
+        "apiEvent": "added",
+        "id": "5f1239d7-9be2-4dcb-ac48-74f076c9dd93",
+        "assetName": "AutomationIntegrations.Read.All",
+        "assetDefinition": "Read all security automation integrations",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#automationintegrationsreadall"
+    },
+    {
+        "detectedOn": "2026-12-11",
+        "apiEvent": "added",
+        "id": "5ed0170d-8ae2-43f6-a16e-fbc0fd016d17",
+        "assetName": "AutomationIntegrations.ReadWrite.All",
+        "assetDefinition": "Read and write all security automation integrations",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#automationintegrationsreadwriteall"
+    },
+    {
+        "detectedOn": "2026-12-11",
+        "apiEvent": "added",
+        "id": "8012c0bf-6eef-49e9-b0a1-1b81d5c9e4af",
+        "assetName": "AutomationPlaybooks.Read.All",
+        "assetDefinition": "Read all security playbooks",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#automationplaybooksreadall"
+    },
+    {
+        "detectedOn": "2026-12-11",
+        "apiEvent": "added",
+        "id": "87d89551-9fa8-4d45-a8b3-14fbea15e92b",
+        "assetName": "AutomationPlaybooks.ReadExecutions.All",
+        "assetDefinition": "Read all security playbook executions",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#automationplaybooksreadexecutionsall"
+    },
+    {
+        "detectedOn": "2026-12-11",
+        "apiEvent": "added",
+        "id": "4aef8a20-4652-4d8d-8e04-7b24a298ad65",
+        "assetName": "AutomationPlaybooks.ReadWrite.All",
+        "assetDefinition": "Read and write all security playbooks",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#automationplaybooksreadwriteall"
+    },
+    {
+        "detectedOn": "2026-12-11",
+        "apiEvent": "added",
+        "id": "e5b6e2ad-52f5-4c7b-8adf-44cc872ef2e1",
+        "assetName": "AutomationPlaybooks.ReadWriteExecutions.All",
+        "assetDefinition": "Create and read all security playbook executions",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#automationplaybooksreadwriteexecutionsall"
+    },
+    {
+        "detectedOn": "2026-12-11",
+        "apiEvent": "added",
+        "id": "1e10acef-60ab-47bf-bf88-7fd8d39f7faa",
+        "assetName": "CopilotCostManagement-UserData.Read.All",
+        "assetDefinition": "Read Copilot cost data for all users and groups",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#copilotcostmanagement-userdatareadall"
+    },
+    {
+        "detectedOn": "2026-12-11",
+        "apiEvent": "added",
+        "id": "b5847c52-61b1-4d49-af78-317c35c0312b",
+        "assetName": "LifecyclePolicies-Guests.Read.All",
+        "assetDefinition": "Read identity lifecycle policies for external guests",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#lifecyclepolicies-guestsreadall"
+    },
+    {
+        "detectedOn": "2026-12-11",
+        "apiEvent": "added",
+        "id": "c1f593ee-95ab-4ff0-9112-476cc8105f6d",
+        "assetName": "LifecyclePolicies-Guests.ReadWrite.All",
+        "assetDefinition": "Read and write identity lifecycle policies for external guests",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#lifecyclepolicies-guestsreadwriteall"
+    },
+    {
+        "detectedOn": "2026-12-11",
+        "apiEvent": "added",
+        "id": "80e08075-4d97-48e8-a02b-4364b3266255",
+        "assetName": "ResourcePolicyEvaluationEvent.Read.All",
+        "assetDefinition": "Read all resource policy evaluation events",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#resourcepolicyevaluationeventreadall"
+    },
+    {
         "detectedOn": "2026-11-26",
         "apiEvent": "added",
         "id": "e40cb444-6d43-4ec1-812c-7d2558b795a1",
