@@ -18,34 +18,10 @@
     {
         "detectedOn": "2026-12-11",
         "apiEvent": "added",
-        "id": "8012c0bf-6eef-49e9-b0a1-1b81d5c9e4af",
-        "assetName": "AutomationPlaybooks.Read.All",
-        "assetDefinition": "Read all security playbooks",
-        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#automationplaybooksreadall"
-    },
-    {
-        "detectedOn": "2026-12-11",
-        "apiEvent": "added",
         "id": "87d89551-9fa8-4d45-a8b3-14fbea15e92b",
         "assetName": "AutomationPlaybooks.ReadExecutions.All",
         "assetDefinition": "Read all security playbook executions",
         "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#automationplaybooksreadexecutionsall"
-    },
-    {
-        "detectedOn": "2026-12-11",
-        "apiEvent": "added",
-        "id": "4aef8a20-4652-4d8d-8e04-7b24a298ad65",
-        "assetName": "AutomationPlaybooks.ReadWrite.All",
-        "assetDefinition": "Read and write all security playbooks",
-        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#automationplaybooksreadwriteall"
-    },
-    {
-        "detectedOn": "2026-12-11",
-        "apiEvent": "added",
-        "id": "e5b6e2ad-52f5-4c7b-8adf-44cc872ef2e1",
-        "assetName": "AutomationPlaybooks.ReadWriteExecutions.All",
-        "assetDefinition": "Create and read all security playbook executions",
-        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#automationplaybooksreadwriteexecutionsall"
     },
     {
         "detectedOn": "2026-12-11",
@@ -58,121 +34,9 @@
     {
         "detectedOn": "2026-12-11",
         "apiEvent": "added",
-        "id": "b5847c52-61b1-4d49-af78-317c35c0312b",
-        "assetName": "LifecyclePolicies-Guests.Read.All",
-        "assetDefinition": "Read identity lifecycle policies for external guests",
-        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#lifecyclepolicies-guestsreadall"
-    },
-    {
-        "detectedOn": "2026-12-11",
-        "apiEvent": "added",
         "id": "c1f593ee-95ab-4ff0-9112-476cc8105f6d",
         "assetName": "LifecyclePolicies-Guests.ReadWrite.All",
         "assetDefinition": "Read and write identity lifecycle policies for external guests",
         "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#lifecyclepolicies-guestsreadwriteall"
-    },
-    {
-        "detectedOn": "2026-12-11",
-        "apiEvent": "added",
-        "id": "80e08075-4d97-48e8-a02b-4364b3266255",
-        "assetName": "ResourcePolicyEvaluationEvent.Read.All",
-        "assetDefinition": "Read all resource policy evaluation events",
-        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#resourcepolicyevaluationeventreadall"
-    },
-    {
-        "detectedOn": "2026-11-26",
-        "apiEvent": "added",
-        "id": "e40cb444-6d43-4ec1-812c-7d2558b795a1",
-        "assetName": "Policy.Read.AuthFeatureToggle",
-        "assetDefinition": "Read feature toggle policy",
-        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#policyreadauthfeaturetoggle"
-    },
-    {
-        "detectedOn": "2026-11-26",
-        "apiEvent": "added",
-        "id": "8001e13e-118d-41c3-b49b-23d85b97ce96",
-        "assetName": "Policy.ReadWrite.AuthFeatureToggle",
-        "assetDefinition": "Read and write feature toggle policy",
-        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#policyreadwriteauthfeaturetoggle"
-    },
-    {
-        "detectedOn": "2026-11-19",
-        "apiEvent": "added",
-        "id": "3d67268e-b577-45f4-8feb-347a5ca24a37",
-        "assetName": "DynamicPermissions.Read.DetectionAndRemediation",
-        "assetDefinition": "Read all dynamic permission detections and remediation history",
-        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#dynamicpermissionsreaddetectionandremediation"
-    },
-    {
-        "detectedOn": "2026-11-13",
-        "apiEvent": "added",
-        "id": "d80433ba-c09b-4b88-a6bf-1082396453c1",
-        "assetName": "AutomationRules.Read.All",
-        "assetDefinition": "Read all security automation rules and runs",
-        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#automationrulesreadall"
-    },
-    {
-        "detectedOn": "2026-11-13",
-        "apiEvent": "added",
-        "id": "7204d4f0-1c22-42ce-adf2-a9f29db01c68",
-        "assetName": "AutomationRules.ReadWrite.All",
-        "assetDefinition": "Read and write all security automation rules",
-        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#automationrulesreadwriteall"
-    },
-    {
-        "detectedOn": "2026-11-13",
-        "apiEvent": "added",
-        "id": "4c0843c0-d623-4e87-b4c1-93777f7be9e8",
-        "assetName": "CloudLicensing.ClaimLicenses.All",
-        "assetDefinition": "Claim and unclaim cloud licenses",
-        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#cloudlicensingclaimlicensesall"
-    },
-    {
-        "detectedOn": "2026-11-13",
-        "apiEvent": "added",
-        "id": "8e41e0e4-d03a-475a-8ece-129d8cde33f2",
-        "assetName": "CopilotCostManagement-Assignment.Read.All",
-        "assetDefinition": "Read Copilot spending policy assignments",
-        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#copilotcostmanagement-assignmentreadall"
-    },
-    {
-        "detectedOn": "2026-11-13",
-        "apiEvent": "added",
-        "id": "e8d341e1-ddd7-422e-83ee-b3cd34f21d0a",
-        "assetName": "CopilotCostManagement-Assignment.ReadWrite.All",
-        "assetDefinition": "Read and write Copilot spending policy assignments",
-        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#copilotcostmanagement-assignmentreadwriteall"
-    },
-    {
-        "detectedOn": "2026-11-13",
-        "apiEvent": "added",
-        "id": "7f06c49d-bf28-43b5-bad0-0805f51d0bf7",
-        "assetName": "CopilotCostManagement-Policy.Read.All",
-        "assetDefinition": "Read Copilot spending policies",
-        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#copilotcostmanagement-policyreadall"
-    },
-    {
-        "detectedOn": "2026-11-13",
-        "apiEvent": "added",
-        "id": "14b35599-28a4-4a40-bc65-7cdca3d4e141",
-        "assetName": "CopilotCostManagement-Policy.ReadWrite.All",
-        "assetDefinition": "Read and write Copilot spending policies",
-        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#copilotcostmanagement-policyreadwriteall"
-    },
-    {
-        "detectedOn": "2026-11-13",
-        "apiEvent": "added",
-        "id": "ec42fb68-397f-40ab-baa1-c8d0b745a680",
-        "assetName": "CopilotCostManagement-Reports.Read.All",
-        "assetDefinition": "Read Copilot cost reports and export results",
-        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#copilotcostmanagement-reportsreadall"
-    },
-    {
-        "detectedOn": "2026-11-13",
-        "apiEvent": "added",
-        "id": "f033faa1-6d51-46ba-824a-ad86f514eed1",
-        "assetName": "CopilotCostManagement.Read.All",
-        "assetDefinition": "Read all Copilot cost management data",
-        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#copilotcostmanagementreadall"
     }
 ]

@@ -101,6 +101,16 @@
     },
     {
         "tier": "0",
+        "id": "e5b6e2ad-52f5-4c7b-8adf-44cc872ef2e1",
+        "assetName": "AutomationPlaybooks.ReadWriteExecutions.All",
+        "assetDefinition": "Create and read all security playbook executions",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#automationplaybooksreadwriteexecutionsall",
+        "pathType": "Indirect",
+        "shortestPath": "Same as ContentHub-Installed.ReadWrite.All: can trigger execution of an existing security automation playbook (Logic App) whose managed identity/connection is authorized to manage Entra ID role assignments or disable/block user accounts, and ride that identity to assign Global Admin to a controlled account or lock out every admin account including break-glass.",
+        "example": "TA controls an SP with AutomationPlaybooks.ReadWriteExecutions.All. TA identifies an installed security playbook whose managed identity/connection is authorized to manage role assignments or disable Entra ID user accounts (e.g. a Content Hub-installed remediation playbook, or a Sentinel/Defender manually-triggerable 'entity' playbook). TA creates a new execution of that playbook, supplying a TA-controlled account (or every admin account in turn) as the target entity. The playbook's privileged identity carries out the configured action, assigning Global Admin to the controlled account, or disabling every admin account including break-glass."
+    },
+    {
+        "tier": "0",
         "id": "0c6404f6-8e7a-413b-adc0-e9b750d959c8",
         "assetName": "ContentHub-Installed.ReadWrite.All",
         "assetDefinition": "Allows the app to read which Content Hub security content packages and content items the organization has installed, and to create, update, and delete installed packages and package-scoped content items in the organization, without a signed-in user.",
@@ -955,6 +965,38 @@
     },
     {
         "tier": "1",
+        "id": "8012c0bf-6eef-49e9-b0a1-1b81d5c9e4af",
+        "assetName": "AutomationPlaybooks.Read.All",
+        "assetDefinition": "Read all security playbooks",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#automationplaybooksreadall",
+        "sensitiveDataAccess": false
+    },
+    {
+        "tier": "1",
+        "id": "4aef8a20-4652-4d8d-8e04-7b24a298ad65",
+        "assetName": "AutomationPlaybooks.ReadWrite.All",
+        "assetDefinition": "Read and write all security playbooks",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#automationplaybooksreadwriteall",
+        "sensitiveDataAccess": false
+    },
+    {
+        "tier": "1",
+        "id": "d80433ba-c09b-4b88-a6bf-1082396453c1",
+        "assetName": "AutomationRules.Read.All",
+        "assetDefinition": "Allows the app to read all security automation rules, without a signed-in user.",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#automationrulesreadall",
+        "sensitiveDataAccess": false
+    },
+    {
+        "tier": "1",
+        "id": "7204d4f0-1c22-42ce-adf2-a9f29db01c68",
+        "assetName": "AutomationRules.ReadWrite.All",
+        "assetDefinition": "Allows the app to read and write all security automation rules, without a signed-in user.",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#automationrulesreadwriteall",
+        "sensitiveDataAccess": false
+    },
+    {
+        "tier": "1",
         "id": "18133149-5489-40ac-80f0-4b6fa85f6cdc",
         "assetName": "BackupRestore-Configuration.ReadWrite.All",
         "assetDefinition": "Allows the app to read and update the backup configuration, and list of Microsoft 365 service resources to be backed-up, without a signed-in user.",
@@ -1235,6 +1277,14 @@
     },
     {
         "tier": "1",
+        "id": "4c0843c0-d623-4e87-b4c1-93777f7be9e8",
+        "assetName": "CloudLicensing.ClaimLicenses.All",
+        "assetDefinition": "Allows an approved app to claim and unclaim supported product licenses for users in the tenant, without a signed-in user.",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#cloudlicensingclaimlicensesall",
+        "sensitiveDataAccess": false
+    },
+    {
+        "tier": "1",
         "id": "3b4349e1-8cf5-45a3-95b7-69d1751d3e6a",
         "assetName": "CloudPC.ReadWrite.All",
         "assetDefinition": "Allows the app to read and write the properties of Cloud PCs, without a signed-in user.",
@@ -1288,6 +1338,30 @@
         "assetDefinition": "Allows the application to upload bulk contents activity audit logs to the audit store.",
         "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#contentactivitywrite",
         "sensitiveDataAccess": true
+    },
+    {
+        "tier": "1",
+        "id": "e8d341e1-ddd7-422e-83ee-b3cd34f21d0a",
+        "assetName": "CopilotCostManagement-Assignment.ReadWrite.All",
+        "assetDefinition": "Allows the app to read and change which users and security groups each Copilot spending policy applies to, without a signed-in user. Adding or removing an assignment immediately changes which users are subject to that policy's spending limits, and may grant or remove their ability to consume Copilot credits. This also exposes the identifiers of the security groups targeted by each policy.",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#copilotcostmanagement-assignmentreadwriteall",
+        "sensitiveDataAccess": false
+    },
+    {
+        "tier": "1",
+        "id": "14b35599-28a4-4a40-bc65-7cdca3d4e141",
+        "assetName": "CopilotCostManagement-Policy.ReadWrite.All",
+        "assetDefinition": "Allows the app to read, create, and update Copilot spending policies without a signed-in user. It can manage alert settings and recipients, set the initial audience, and select a billing method. New or changed policies may take effect immediately and restrict user spending. The app can also see who created and last modified each policy. Deleting a policy requires a signed-in administrator.",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#copilotcostmanagement-policyreadwriteall",
+        "sensitiveDataAccess": false
+    },
+    {
+        "tier": "1",
+        "id": "ec42fb68-397f-40ab-baa1-c8d0b745a680",
+        "assetName": "CopilotCostManagement-Reports.Read.All",
+        "assetDefinition": "Allows the app to read the organization's aggregate Copilot cost data without a signed-in user, including its credit balance and usage and spending reports. It can also check Copilot cost export job status and download completed exports, which may contain full report details. This permission is separate from Reports.Read.All for Microsoft 365 Copilot usage reporting.",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#copilotcostmanagement-reportsreadall",
+        "sensitiveDataAccess": false
     },
     {
         "tier": "1",
@@ -2403,6 +2477,14 @@
     },
     {
         "tier": "1",
+        "id": "8001e13e-118d-41c3-b49b-23d85b97ce96",
+        "assetName": "Policy.ReadWrite.AuthFeatureToggle",
+        "assetDefinition": "Read and write feature toggle policy",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#policyreadwriteauthfeaturetoggle",
+        "sensitiveDataAccess": false
+    },
+    {
+        "tier": "1",
         "id": "fb221be6-99f2-473f-bd32-01c6a0e9ca3b",
         "assetName": "Policy.ReadWrite.Authorization",
         "assetDefinition": "Allows the app to read and write your organization's authorization policy without a signed in user. For example, authorization policies can control some of the permissions that the out-of-the-box user role has by default.",
@@ -2728,6 +2810,14 @@
         "assetDefinition": "Evaluate resource policies",
         "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#resourcepolicyevaluationreadall",
         "sensitiveDataAccess": false
+    },
+    {
+        "tier": "1",
+        "id": "80e08075-4d97-48e8-a02b-4364b3266255",
+        "assetName": "ResourcePolicyEvaluationEvent.Read.All",
+        "assetDefinition": "Read all resource policy evaluation events",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#resourcepolicyevaluationeventreadall",
+        "sensitiveDataAccess": true
     },
     {
         "tier": "1",
@@ -4390,6 +4480,27 @@
     },
     {
         "tier": "2",
+        "id": "8e41e0e4-d03a-475a-8ece-129d8cde33f2",
+        "assetName": "CopilotCostManagement-Assignment.Read.All",
+        "assetDefinition": "Allows the app to read which users and security groups each Copilot spending policy applies to, without a signed-in user. This exposes the identifiers of the security groups and the users that are targeted by each policy.",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#copilotcostmanagement-assignmentreadall"
+    },
+    {
+        "tier": "2",
+        "id": "7f06c49d-bf28-43b5-bad0-0805f51d0bf7",
+        "assetName": "CopilotCostManagement-Policy.Read.All",
+        "assetDefinition": "Allows the app to read Copilot spending policies and their configuration without a signed-in user, including budget limits and alert thresholds. This also exposes the identities of the users who created and last modified each policy and of the users who receive its alert notifications.",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#copilotcostmanagement-policyreadall"
+    },
+    {
+        "tier": "2",
+        "id": "f033faa1-6d51-46ba-824a-ad86f514eed1",
+        "assetName": "CopilotCostManagement.Read.All",
+        "assetDefinition": "Allows the app to read the organization's Copilot credit balance and usage by service and funding class without a signed-in user, plus per-user rankings, security-group usage and raw per-user usage by service or activity session, with native session identifiers when available and first and last activity timestamps. Excludes individual user balances, spending policies and assignments.",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#copilotcostmanagementreadall"
+    },
+    {
+        "tier": "2",
         "id": "72f0655d-6228-4ddc-8e1b-164973b9213b",
         "assetName": "CopilotPackages.Read.All",
         "assetDefinition": "Allows the app to read packages information without a signed-in user.",
@@ -4619,6 +4730,13 @@
         "assetName": "Domain-InternalFederation.Read.All",
         "assetDefinition": "Read internal federation configuration for a domain.",
         "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#domaininternalfederationreadall"
+    },
+    {
+        "tier": "2",
+        "id": "3d67268e-b577-45f4-8feb-347a5ca24a37",
+        "assetName": "DynamicPermissions.Read.DetectionAndRemediation",
+        "assetDefinition": "Read all dynamic permission detections and remediation history",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#dynamicpermissionsreaddetectionandremediation"
     },
     {
         "tier": "2",
@@ -5007,6 +5125,13 @@
     },
     {
         "tier": "2",
+        "id": "b5847c52-61b1-4d49-af78-317c35c0312b",
+        "assetName": "LifecyclePolicies-Guests.Read.All",
+        "assetDefinition": "Read identity lifecycle policies for external guests",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#lifecyclepolicies-guestsreadall"
+    },
+    {
+        "tier": "2",
         "id": "7c67316a-232a-4b84-be22-cea2c0906404",
         "assetName": "LifecycleWorkflows.Read.All",
         "assetDefinition": "Allows the app to list and read all workflows, tasks and related lifecycle workflows resources without a signed-in user.",
@@ -5256,6 +5381,13 @@
         "assetName": "Policy.Read.AuthenticationMethod",
         "assetDefinition": "Allows the app to read all authentication method policies for the tenant, without a signed-in user. ",
         "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#policyreadauthenticationmethod"
+    },
+    {
+        "tier": "2",
+        "id": "e40cb444-6d43-4ec1-812c-7d2558b795a1",
+        "assetName": "Policy.Read.AuthFeatureToggle",
+        "assetDefinition": "Read feature toggle policy",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#policyreadauthfeaturetoggle"
     },
     {
         "tier": "2",

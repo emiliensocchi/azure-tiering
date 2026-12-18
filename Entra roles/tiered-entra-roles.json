@@ -403,6 +403,15 @@
     },
     {
         "tier": "1",
+        "id": "ddc7372f-4ece-4e8d-8010-1b36d9992d23",
+        "assetName": "B2B Policy Administrator",
+        "assetDefinition": "Create, read, update, and delete B2B management policies, and set the tenant-default policy.",
+        "documentationUri": "https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#b2b-policy-administrator",
+        "providesFullAccessTo": "Microsoft Entra B2B collaboration policy: the domain allow/block list, invitation auto-redemption behaviour and preview-feature opt-in of the b2bManagementPolicy object(s), and which one is the tenant default. Note: this does not grant the ability to send invitations itself; where 'members can invite guests' is already enabled, it can widen the pool of external domains usable for the Guest Inviter dynamic-group abuse chain.",
+        "sensitiveDataAccess": false
+    },
+    {
+        "tier": "1",
         "id": "aaf43236-0c0d-4d5f-883a-6955382ac081",
         "assetName": "B2C IEF Keyset Administrator",
         "assetDefinition": "Can manage secrets for federation and encryption in the Identity Experience Framework (IEF).",
@@ -742,6 +751,15 @@
         "documentationUri": "https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#purview-workload-content-writer",
         "providesFullAccessTo": "Read and write access to Microsoft 365 content (SharePoint, Teams, OneDrive, Exchange) through Microsoft Purview operations (e.g. holds, privacy and data security investigations). Note: the role is synced from Purview role groups and only authorizes Purview operations; it grants no Entra administrative permissions.",
         "sensitiveDataAccess": true
+    },
+    {
+        "tier": "1",
+        "id": "c0c46a03-c257-4f91-ab71-3c7e59c89d97",
+        "assetName": "Resource Policy Administrator",
+        "assetDefinition": "Users in this role have full permissions to create, read, update, delete, and evaluate resource policies, their assignments, and the tenant-wide resource policy configuration in Microsoft Graph. This role is intended for senior and compliance administrators who are responsible for the entire lifecycle of resource access policies. Assigning this role grants comprehensive control over how resource policies are defined and enforced across the organization.",
+        "documentationUri": "https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#resource-policy-administrator",
+        "providesFullAccessTo": "Full lifecycle management (create/update/delete/read) of Microsoft Entra resource policy (preview) definitions, assignments and tenant configuration, and the ability to evaluate policies against simulated or live Microsoft Graph requests. This Rego/OPA-based preventive engine can create tenant-wide 'enforce' assignments that block matching Microsoft Graph create/update/delete/invokeAction requests on sensitive directory resource types (users, groups, applications, service principals, app role assignments, directory roles, role assignments/definitions, authorizationPolicy, Conditional Access and cross-tenant access policies, named locations, PIM group requests, agent identities) and application/service-principal credential operations (addPassword/addKey/addTokenSigningCertificate). Note: it can only allow or deny a write someone else is already permitted to attempt - official documentation states an exception 'doesn't grant permission to perform the operation or bypass other policies', and resourcePolicy objects are not themselves a supported policy target, so a malicious policy can't block its own removal; granting the tenant's privileged-read application actual Graph permissions needs a separate Privileged Role Administrator consent step this role can't perform alone.",
+        "sensitiveDataAccess": false
     },
     {
         "tier": "1",
@@ -1106,6 +1124,20 @@
         "assetName": "Reports Reader",
         "assetDefinition": "Can read sign-in and audit reports.",
         "documentationUri": "https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#reports-reader"
+    },
+    {
+        "tier": "2",
+        "id": "1dae4b79-8aea-40ab-9ad0-30d3ab1fa9c1",
+        "assetName": "Resource Policy Evaluator",
+        "assetDefinition": "Users in this role can evaluate resource policies to understand their impact and outcome. This role does not grant any read or write access to the policy definitions or assignments themselves, making it ideal for developers, testers, and automated tools that need to perform policy validation as part of a development or CI/CD pipeline.",
+        "documentationUri": "https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#resource-policy-evaluator"
+    },
+    {
+        "tier": "2",
+        "id": "311877b7-9a2e-4337-81c2-068a250eaa22",
+        "assetName": "Resource Policy Reader",
+        "assetDefinition": "Users in this role have read-only access to resource policy definitions, assignments, and the tenant-wide resource policy configuration in Microsoft Graph. They can also evaluate policies to understand their impact, making this role ideal for audit, compliance, and support personnel who need to validate and troubleshoot policies without the ability to modify them.",
+        "documentationUri": "https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#resource-policy-reader"
     },
     {
         "tier": "2",
