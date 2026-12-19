@@ -1,5 +1,77 @@
 [
     {
+        "detectedOn": "2026-12-19",
+        "apiEvent": "added",
+        "id": "080b5a9f-6dee-4e28-963e-5f258cc23d1d",
+        "assetName": "AppRegistration.Create",
+        "assetDefinition": "Register new applications",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#appregistrationcreate"
+    },
+    {
+        "detectedOn": "2026-12-19",
+        "apiEvent": "added",
+        "id": "b8eb98ef-e333-4e3a-8fca-011c4648cea6",
+        "assetName": "AppRegistration.DeleteRestore.All",
+        "assetDefinition": "Delete and restore applications",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#appregistrationdeleterestoreall"
+    },
+    {
+        "detectedOn": "2026-12-19",
+        "apiEvent": "added",
+        "id": "0618d785-fdf6-4c3d-b6ab-6023546d8a44",
+        "assetName": "AppRegistration.EnableDisable.All",
+        "assetDefinition": "Enable and disable applications",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#appregistrationenabledisableall"
+    },
+    {
+        "detectedOn": "2026-12-19",
+        "apiEvent": "added",
+        "id": "009809bc-2167-41d8-8c9d-17c0823c363f",
+        "assetName": "DynamicPermissionAssignments.Read.All",
+        "assetDefinition": "Read all Dynamic Access assignments in the tenant",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#dynamicpermissionassignmentsreadall"
+    },
+    {
+        "detectedOn": "2026-12-19",
+        "apiEvent": "added",
+        "id": "f6553d0b-5d3e-4772-a288-45682f5c59d4",
+        "assetName": "DynamicPermissionRequests.Read.All",
+        "assetDefinition": "Read all Dynamic Access requests in the tenant",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#dynamicpermissionrequestsreadall"
+    },
+    {
+        "detectedOn": "2026-12-19",
+        "apiEvent": "added",
+        "id": "174b773e-ed63-4e09-b048-b5699d78b84b",
+        "assetName": "DynamicPermissionSessions.Read.All",
+        "assetDefinition": "Read all Dynamic Access sessions in the tenant",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#dynamicpermissionsessionsreadall"
+    },
+    {
+        "detectedOn": "2026-12-19",
+        "apiEvent": "added",
+        "id": "aaf8720f-b808-448b-bc0a-741b5034aa08",
+        "assetName": "DynamicPermissionSettings.Read.All",
+        "assetDefinition": "Read tenant-wide Dynamic Permissions settings",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#dynamicpermissionsettingsreadall"
+    },
+    {
+        "detectedOn": "2026-12-19",
+        "apiEvent": "added",
+        "id": "02ad201a-95a5-4296-86c7-2320d8356785",
+        "assetName": "DynamicPermissionSettings.ReadWrite.All",
+        "assetDefinition": "Read and write tenant-wide Dynamic Permissions settings",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#dynamicpermissionsettingsreadwriteall"
+    },
+    {
+        "detectedOn": "2026-12-19",
+        "apiEvent": "added",
+        "id": "e842f9b2-a5da-4f6f-a654-ebecbec6a4cd",
+        "assetName": "ServicePrincipal.DeleteRestore.All",
+        "assetDefinition": "Delete and restore service principals",
+        "documentationUri": "https://learn.microsoft.com/en-us/graph/permissions-reference#serviceprincipaldeleterestoreall"
+    },
+    {
         "detectedOn": "2026-12-11",
         "apiEvent": "added",
         "id": "5f1239d7-9be2-4dcb-ac48-74f076c9dd93",
